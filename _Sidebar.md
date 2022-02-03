@@ -7,7 +7,7 @@
  </ul>
 <h1>🛠 Trouble Shooting</h1>
  <ul>
-  <li><a href="https://github.com/TnIoP/sasohae/wiki/Trouble-Shooting">Trouble Shooting</li>
+  <li><a href="https://github.com/Johnberman-J/sasohae/wiki/Trouble-Shooting">Trouble Shooting</li>
  </ul>
 <h1>📚 Documents</h1>
  <ul>
