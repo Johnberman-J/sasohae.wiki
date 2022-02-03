@@ -12,5 +12,5 @@
 <h1>📚 Documents</h1>
  <ul>
   <li><a href="https://github.com/Johnberman-J/sasohae/wiki/Appendix">Appendix</li>
-  <li><a href="">References</li>
+  <li><a href="https://github.com/Johnberman-J/sasohae/wiki/References">References</li>
  </ul>
